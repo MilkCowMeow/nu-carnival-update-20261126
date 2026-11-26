@@ -12,7 +12,7 @@ if (motionToggle && motionImage && motionStatus) {
     motionToggle.setAttribute('aria-pressed', String(!playing));
     motionToggle.textContent = playing ? '播放动画' : '停止动画';
     motionImage.src = playing ? poster : animation;
-    motionStatus.textContent = playing ? '' : '正在载入原始 GIF';
+    motionStatus.textContent = playing ? '' : '正在载入 GIF';
   });
 
   motionImage.addEventListener('load', () => {
@@ -23,7 +23,7 @@ if (motionToggle && motionImage && motionStatus) {
     if (motionImage.src !== animation) return;
     motionToggle.setAttribute('aria-pressed', 'false');
     motionToggle.textContent = '播放动画';
-    motionStatus.textContent = '动图加载失败，可使用原始 GIF 链接重试。';
+    motionStatus.textContent = '动图加载失败，可使用 GIF 链接重试。';
     motionImage.src = poster;
   });
 }
