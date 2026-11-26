@@ -45,3 +45,20 @@ if ('IntersectionObserver' in window && sections.length) {
   sections.forEach((section) => observer.observe(section));
   update();
 }
+
+for (const select of document.querySelectorAll('.audio-track')) {
+  const panel = select.closest('.audio-panel');
+  const player = panel.querySelector('audio');
+  const directLink = panel.querySelector('.audio-link');
+  select.addEventListener('change', () => {
+    player.src = select.value;
+    directLink.href = select.value;
+  });
+}
+
+const openLinkedDetails = () => {
+  const target = document.getElementById(window.location.hash.slice(1));
+  if (target instanceof HTMLDetailsElement) target.open = true;
+};
+window.addEventListener('hashchange', openLinkedDetails);
+openLinkedDetails();
