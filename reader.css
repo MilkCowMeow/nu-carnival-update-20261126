@@ -70,6 +70,25 @@
 .reader-table .table-responsive, .reader-entry > .item-body > .table-responsive {
   border: 1px solid #dfe3d8; background: #fffefa;
 }
+.battle-stage-link { color: var(--leaf); text-underline-offset: .15em; }
+.battle-guides { display: grid; gap: .75rem; margin-block-start: .85rem; }
+.stage-mechanics { min-width: 0; scroll-margin-top: .8rem; padding: clamp(.68rem, 2.1vw, 1.2rem); background: #f7f8f3; border: 1px solid #d5dbd0; overflow-wrap: anywhere; }
+.stage-mechanics:target { border-color: #738b78; }
+.battle-stage-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; column-gap: .65rem; padding-block-end: .5rem; border-bottom: 1px solid #d5dbd0; }
+.battle-stage-heading h4 { margin: 0; color: var(--forest); font-size: 1.05rem; }
+.battle-stage-heading span, .battle-note { color: var(--muted); font-size: .88rem; }
+.stage-mechanics h5 { margin: .8rem 0 .35rem; color: var(--leaf); font: 700 .95rem/1.45 var(--sans); }
+.battle-note { margin: .28rem 0; }
+.battle-tips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .42rem; margin: 0; }
+.battle-tips > div { min-width: 0; padding: .45rem .58rem; background: #fffefa; border-left: 2px solid #9eaa97; }
+.battle-tips dt { font-weight: 700; color: var(--forest); }
+.battle-tips dd { margin: .2rem 0 0; white-space: pre-line; }
+.battle-turns { margin: 0; border-top: 1px solid #d5dbd0; }
+.battle-row { display: grid; grid-template-columns: minmax(6rem, 9rem) minmax(0, 1fr); gap: .6rem; padding: .5rem .54rem; border-bottom: 1px solid #d5dbd0; background: #fffefa; }
+.battle-row dt { color: var(--leaf); font-weight: 700; white-space: pre-line; }
+.battle-row dd { min-width: 0; margin: 0; }
+.battle-row dd > p { white-space: pre-line; }
+.battle-condition { display: inline-block; margin: 0 .28rem .15rem .4rem; padding: .02rem .3rem; border-radius: .18rem; background: #f1ead7; color: #704c20; font-size: .81rem; }
 .page-panel { font-family: var(--prose); }
 .page-panel > p { margin-bottom: .52rem; }
 .page-panel .table-responsive { overflow-x: auto; }
@@ -102,4 +121,6 @@
   .page-panel .voice-library { grid-template-columns: minmax(0, 1fr); }
   .chapter-copy { padding-inline: .75rem; }
   .media-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .battle-tips, .battle-row { grid-template-columns: minmax(0, 1fr); }
+  .battle-row { gap: .08rem; }
 }
