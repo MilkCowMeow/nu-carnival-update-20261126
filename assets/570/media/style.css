@@ -1,0 +1,47 @@
+.mc57-sound{--sblue:var(--accent,#0066cc);--sgray:var(--muted,#61656e);--sbg:var(--surface,#f5f5f7);color:var(--ink,#1d1d1f);margin-inline:auto;max-width:1120px}
+.mc57-sound button,.mc57-sound input{color:inherit;font:inherit;cursor:pointer}
+.mc57-sound button{border:0;background:none;padding:5px 0;line-height:1.4}
+.mc57-sound button:focus-visible,.mc57-sound a:focus-visible{outline:3px solid var(--sblue);outline-offset:3px}
+.mc57-sound .mc57-current{background:var(--sbg);padding:clamp(18px,3.5vw,38px);border-radius:24px;margin:24px auto;display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);gap:14px 6%;align-items:center}
+.mc57-current .mc57-label,.mc57-current .mc57-player-buttons{display:flex;align-items:center;gap:16px;font-size:14px;color:var(--sblue)}
+.mc57-label{grid-column:1/2;font-weight:600}
+.mc57-label span:last-child{color:var(--sgray);font-weight:400;font-variant-numeric:tabular-nums}
+.mc57-current .mc57-title{font-size:clamp(23px,2.1vw,30px);font-weight:650;letter-spacing:-.022em;line-height:1.35;overflow-wrap:anywhere;grid-column:1/2}
+.mc57-sound .mc57-current audio{display:block;width:100%;height:42px;max-width:none;grid-column:2/3;grid-row:2;margin:0}
+.mc57-current .mc57-player-buttons{grid-column:2/3;grid-row:3;margin-inline:10px;font-size:14px}
+.mc57-player-buttons label{margin-left:auto;display:flex;gap:7px;color:var(--sgray);cursor:pointer;align-items:center}
+.mc57-player-buttons input{margin:0;accent-color:var(--sblue);width:15px;height:15px}
+.mc57-current .mc57-wave{display:flex;align-items:center;justify-content:space-between;gap:1px;height:40px;grid-column:1/2;grid-row:3}
+.mc57-wave i{flex:1 1 auto;max-width:3px;min-width:1px;border-radius:4px;background:#c2ccd9}
+.mc57-wave i.is-past{background:var(--sblue)}
+.mc57-sound .mc57-chooser{display:none;flex-wrap:wrap;gap:8px;margin-block:22px}
+.mc57-sound.is-ready .mc57-chooser{display:flex}
+.mc57-sound:not(.is-ready) .mc57-player-buttons,.mc57-sound:not(.is-ready) .mc57-wave,.mc57-sound .mc57-group[hidden]{display:none}
+.mc57-chooser button{background:var(--sbg);font-size:15px;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.mc57-chooser button span{opacity:.8;font-size:.9em;margin-left:3px;font-variant-numeric:tabular-nums}
+.mc57-chooser button:hover{color:var(--sblue)}
+.mc57-chooser button[aria-pressed=true]{color:#fff;background:var(--sblue)}
+.mc57-sound .mc57-group{padding:0;margin-block:32px 18px}
+.mc57-sound .mc57-group h3{margin:0 0 8px;display:flex;align-items:baseline;gap:16px;font-size:24px}
+.mc57-group h3 span,.mc57-sound .mc57-group p,.mc57-sound .mc57-note{font-size:14px;color:var(--sgray);font-weight:400;line-height:1.7}
+.mc57-sound .mc57-group p{margin:8px 0 14px}
+.mc57-sound .mc57-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%;list-style:none;margin:14px 0 0;padding:0}
+.mc57-sound .mc57-list li{margin:0;padding:0;display:block;border-top:1px solid #e1e4e9}
+.mc57-sound .mc57-list a{display:flex;gap:14px;align-items:center;min-height:76px;padding:13px 3px;border:none;font-weight:500;font-size:16px;color:inherit;text-decoration:none;line-height:1.5}
+.mc57-sound .mc57-list a:hover,.mc57-sound .mc57-list a[aria-current=true]{color:var(--sblue)}
+.mc57-text small,.mc57-duration{display:block;color:var(--sgray);font-size:13px;font-weight:400;font-variant-numeric:tabular-nums}
+.mc57-duration{margin-left:auto}
+.mc57-text small{margin-top:3px}
+.mc57-start{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:34px;height:34px;background:var(--sbg);border-radius:50%;color:var(--sblue)}
+.mc57-start::after{content:"";display:block;width:0;height:0;margin-left:3px;border:6px solid transparent;border-left:9px solid currentColor;border-right:0}
+.mc57-list a[aria-current=true] .mc57-start{background:var(--sblue);color:#fff}
+.mc57-list a.is-playing .mc57-start::after{height:12px;width:4px;box-sizing:content-box;margin:0;border:none;border-left:3px solid currentColor;border-right:3px solid currentColor}
+@media(max-width:760px){
+ .mc57-sound .mc57-current{display:flex;align-items:stretch;flex-direction:column;gap:13px;border-radius:20px}
+ .mc57-current .mc57-wave{height:34px}
+ .mc57-current .mc57-player-buttons{margin:0;gap:14px;font-size:14px}
+ .mc57-sound .mc57-list{grid-template-columns:minmax(0,1fr)}
+ .mc57-chooser button{font-size:14px;padding:8px 12px}
+ .mc57-sound .mc57-list a{font-size:15px}
+}
+
