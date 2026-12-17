@@ -1,0 +1,134 @@
+{
+  "冬日．可爾": {
+    "char": "可爾",
+    "fullname": "凜冬瑰禮",
+    "alias": "冬狼",
+    "rarity": "SSR",
+    "class": "輔助",
+    "element": "水",
+    "potType": "ATK先行",
+    "baseHp": 8112,
+    "baseAtk": 2134,
+    "coolDown": 3,
+    "img": null,
+    "attackRule": [
+      {
+        "type": "輔助",
+        "value": "30%",
+        "turn": 1,
+        "target": "全體",
+        "valueBy": "基礎攻擊力"
+      },
+      {
+        "type": "持續傷害",
+        "value": "50%",
+        "poisonTurn": 2
+      }
+    ],
+    "skillLv1Rule": [
+      {
+        "type": "輔助",
+        "value": "51%",
+        "turn": 2,
+        "target": "全體",
+        "valueBy": "基礎攻擊力"
+      },
+      {
+        "type": "持續傷害增加",
+        "value": "34%",
+        "turn": 3,
+        "target": "全體"
+      }
+    ],
+    "skillLv2Rule": [
+      {
+        "type": "輔助",
+        "value": "60%",
+        "turn": 2,
+        "target": "全體",
+        "valueBy": "基礎攻擊力"
+      },
+      {
+        "type": "持續傷害增加",
+        "value": "34%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "持續傷害增加",
+        "value": "38%",
+        "turn": 3,
+        "target": {
+          "type": "定位",
+          "value": [
+            "攻擊",
+            "妨礙"
+          ]
+        }
+      }
+    ],
+    "skillLv3Rule": [
+      {
+        "type": "輔助",
+        "value": "69%",
+        "turn": 2,
+        "target": "全體",
+        "valueBy": "基礎攻擊力"
+      },
+      {
+        "type": "持續傷害增加",
+        "value": "34%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "持續傷害增加",
+        "value": "38%",
+        "turn": 3,
+        "target": {
+          "type": "定位",
+          "value": [
+            "攻擊",
+            "妨礙"
+          ]
+        }
+      }
+    ],
+    "star3Rule": [
+      {
+        "type": "攻擊力增加",
+        "value": "12%",
+        "target": "全體"
+      },
+      {
+        "type": "我方受到治療增加",
+        "value": "12%",
+        "target": "全體"
+      }
+    ],
+    "star5Rule": [
+      {
+        "type": "持續傷害增加",
+        "value": "34%",
+        "turn": 3,
+        "target": "全體",
+        "condition": {
+          "type": "攻擊方式",
+          "value": "必殺技"
+        }
+      }
+    ],
+    "pot6Rule": [
+      {
+        "type": "攻擊力增加",
+        "value": "3%",
+        "target": "全體"
+      }
+    ],
+    "pot12Rule": [
+      {
+        "type": "免疫睡眠"
+      }
+    ]
+  }
+}

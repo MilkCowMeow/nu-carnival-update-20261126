@@ -1,0 +1,216 @@
+{
+  "冬日．八雲": {
+    "char": "八雲",
+    "fullname": "融霜煦光",
+    "alias": "冬八",
+    "rarity": "SSR",
+    "class": "治療",
+    "element": "光",
+    "potType": "HP先行",
+    "baseHp": 7898,
+    "baseAtk": 2170,
+    "coolDown": 3,
+    "img": null,
+    "attackRule": [
+      {
+        "type": "治療",
+        "value": "75%"
+      }
+    ],
+    "skillLv1Rule": [
+      {
+        "type": "觸發技效果增加",
+        "value": "34%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "攻擊力增加",
+        "value": "17%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "持續治療",
+        "value": "60%",
+        "turn": 3
+      }
+    ],
+    "skillLv2Rule": [
+      {
+        "type": "觸發技效果增加",
+        "value": "68%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "攻擊力增加",
+        "value": "17%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "持續治療",
+        "value": "70%",
+        "turn": 3
+      },
+      {
+        "type": "我方獲得技能",
+        "value": {
+          "type": "治療",
+          "value": "17%",
+          "turn": 99,
+          "uniqueName": "暖陽照耀",
+          "condition": "被攻擊時",
+          "valueBy": "HP",
+          "skillType": "觸發"
+        },
+        "condition": {
+          "type": "已獲得規則",
+          "value": "雪融之時"
+        }
+      },
+      {
+        "type": "我方獲得技能",
+        "value": {
+          "type": "我方獲得技能",
+          "value": {
+            "type": "護盾",
+            "value": "15%",
+            "turn": 1,
+            "valueBy": "HP"
+          },
+          "turn": 99,
+          "target": "全體",
+          "uniqueName": "雪融之時",
+          "condition": {
+            "type": "攻擊方式",
+            "value": "防禦"
+          }
+        }
+      },
+      {
+        "type": "我方獲得技能",
+        "value": {
+          "type": "清除規則",
+          "value": "雪融之時",
+          "turn": 99,
+          "condition": {
+            "type": "攻擊方式",
+            "value": "防禦"
+          }
+        }
+      }
+    ],
+    "skillLv3Rule": [
+      {
+        "type": "觸發技效果增加",
+        "value": "68%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "攻擊力增加",
+        "value": "17%",
+        "turn": 3,
+        "target": "全體"
+      },
+      {
+        "type": "持續治療",
+        "value": "80%",
+        "turn": 3
+      },
+      {
+        "type": "我方獲得技能",
+        "value": {
+          "type": "治療",
+          "value": "17%",
+          "turn": 99,
+          "uniqueName": "暖陽照耀",
+          "condition": "被攻擊時",
+          "valueBy": "HP",
+          "skillType": "觸發"
+        },
+        "condition": {
+          "type": "已獲得規則",
+          "value": "雪融之時"
+        }
+      },
+      {
+        "type": "我方獲得技能",
+        "value": {
+          "type": "我方獲得技能",
+          "value": {
+            "type": "護盾",
+            "value": "15%",
+            "turn": 1,
+            "valueBy": "HP"
+          },
+          "turn": 99,
+          "target": "全體",
+          "uniqueName": "雪融之時",
+          "condition": {
+            "type": "攻擊方式",
+            "value": "防禦"
+          }
+        }
+      },
+      {
+        "type": "我方獲得技能",
+        "value": {
+          "type": "清除規則",
+          "value": "雪融之時",
+          "turn": 99,
+          "condition": {
+            "type": "攻擊方式",
+            "value": "防禦"
+          }
+        }
+      }
+    ],
+    "star3Rule": [
+      {
+        "type": "開場減少冷卻回合",
+        "value": 3,
+        "turn": 1,
+        "condition": {
+          "type": "第n回合",
+          "value": 1
+        }
+      },
+      {
+        "type": "治療",
+        "value": "19%",
+        "condition": "攻擊時",
+        "skillType": "觸發"
+      }
+    ],
+    "star5Rule": [
+      {
+        "type": "最大HP增加",
+        "value": "7.5%",
+        "target": "全體"
+      },
+      {
+        "type": "敵方受到觸發技傷害增加",
+        "value": "17%",
+        "turn": 3,
+        "condition": {
+          "type": "攻擊方式",
+          "value": "必殺技"
+        }
+      }
+    ],
+    "pot6Rule": [
+      {
+        "type": "攻擊力增加",
+        "value": "10%"
+      }
+    ],
+    "pot12Rule": [
+      {
+        "type": "免疫沉默"
+      }
+    ]
+  }
+}
